@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "抖音关注筛查 · 互关保护",
+  "version": "1.8.1",
+  "permissions": ["scripting","webRequest"],
+  "host_permissions": ["https://www.douyin.com/*"],
+  "background": {"service_worker":"worker.js"},
+  "content_scripts": [
+    {"matches":["https://www.douyin.com/*"],"js":["observe.js"],"world":"MAIN","run_at":"document_start"},
+    {"matches":["https://www.douyin.com/*"],"js":["guard.js","rules.js","list.js","panel.js"]}
+  ]
+}

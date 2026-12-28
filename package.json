@@ -1,0 +1,8 @@
+{
+  "name": "douyin-follow-review",
+  "version": "1.8.1",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "test": "node --test" },
+  "devDependencies": { "fake-indexeddb": "6.2.4" }
+}
